@@ -6,6 +6,7 @@ import {
 import DashBoard from "../views/dashboard"
 import DragSVG from "../views/drag"
 import GraphEditor from "../views/graph-editor"
+import Interview from "../views/interview"
 
 const router = createBrowserRouter([
     {
@@ -26,4 +27,8 @@ const router = createBrowserRouter([
             )
         }
     },
+    {
+        path: "/interview",
+        element: <Interview/>,
+    }
 ])
